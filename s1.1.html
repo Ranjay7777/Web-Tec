@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+        form {
+            width: 400px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 5px;
+        }
+        label {
+            font-weight: bold;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 6px;
+            margin: 6px 0 12px 0;
+        }
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            padding: 10px;
+        }
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+<form action="#" method="post">
+    <h2>User Registration Form</h2>
+
+    <label>Username:</label>
+    <input type="text" name="username" required>
+
+    <label>Password:</label>
+    <input type="password" name="password" required minlength="6">
+
+    <label>Email:</label>
+    <input type="email" name="email" required>
+
+    <label>Date of Birth:</label>
+    <input type="date" name="dob" required>
+
+    <label>Father’s Name:</label>
+    <input type="text" name="father_name" required>
+
+    <label>Aadhar Number:</label>
+    <input type="text" name="aadhar" 
+           pattern="[0-9]{12}" 
+           title="Enter 12-digit Aadhar number" 
+           required>
+
+    <label>Address:</label>
+    <textarea name="address" rows="3" required></textarea>
+
+    <input type="submit" value="Register">
+</form>
+
+</body>
+</html>

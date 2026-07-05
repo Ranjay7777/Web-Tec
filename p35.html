@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Resize and Position</title>
+
+    <style>
+        /* Container for the image */
+        .image-container {
+            width: 400px;                 /* desired width of container */
+            height: 400px;                /* desired height of container */
+            position: relative;           /* enable positioning */
+            border: 20px solid rgb(255, 204, 0);       /* optional border */
+            overflow: hidden;             /* hide extra image part */
+        }
+
+        /* Styling for the contained image */
+        .image-container img {
+            width: 100%;                  /* scale image to container width */
+            height: 100%;                 /* scale image to container height */
+            object-fit: cover;            /* cover container without distortion */
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Image Resize and Position Example</h2>
+
+    <div class="image-container">
+        <img src="Modi.jpg" alt="Sample Image">
+    </div>
+
+</body>
+</html>

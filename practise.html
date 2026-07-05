@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mobile Number Tracker</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #f2f2f2;
+    padding: 40px;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    width: 350px;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #aaa;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    margin-top: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.result {
+    margin-top: 15px;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Mobile Number Tracker</h2>
+
+    <input type="text" id="mobile" placeholder="Enter mobile number">
+
+    <button onclick="trackNumber()">Track</button>
+
+    <div class="result" id="output"></div>
+</div>
+
+<script>
+function trackNumber() {
+    let number = document.getElementById("mobile").value.trim();
+    let output = document.getElementById("output");
+
+    let indiaRegex = /^(\+91)?[6-9]\d{9}$/;
+    let internationalRegex = /^\+\d{1,3}\d{6,14}$/;
+
+    if (indiaRegex.test(number)) {
+        output.innerHTML = "📱 Indian Mobile Number 🇮🇳";
+        output.style.color = "green";
+    } 
+    else if (internationalRegex.test(number)) {
+        output.innerHTML = "🌍 International Mobile Number";
+        output.style.color = "blue";
+    } 
+    else {
+        output.innerHTML = "❌ Invalid Mobile Number";
+        output.style.color = "red";
+    }
+}
+</script>
+
+</body>
+</html>*

@@ -1,0 +1,55 @@
+/* Apply styles to the header */
+header {
+    background-color: yellow;
+    color: blue;
+    text-align: center;
+    padding: 5px;
+}
+
+/* Apply styles to the navigation menu */
+nav {
+    background-color: white;
+    padding: 10px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 20px;
+    padding: 10px;
+}
+
+nav li{
+    display: inline;
+    margin-right: 200px;
+}
+
+nav a{
+    text-decoration: solid red;
+    color : green
+}
+
+footer{
+    background-color: lightgray;
+}
+
+/* Apply styles to the footer */
+footer {
+    background-color: orange;
+    color: white;
+    text-align: left;
+    padding: 100px;
+}
+
+/* Group the sections inside the main content area */
+main section {
+    margin-bottom: 20px;
+}
+
+/* Set dimensions for sections */
+section {
+    width: 50%;   /* 45% width for each section */
+    padding: 30px;
+    border: 40px solid pink;
+    float:  left;
+    box-sizing: border-box;
+}

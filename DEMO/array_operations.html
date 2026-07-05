@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Array Operations</title>
+</head>
+<body>
+
+<h2>Array Operations using JavaScript</h2>
+
+<script>
+    // 1) Create an array of numbers
+    let numbers = [10, 20, 30, 40];
+
+    // 2) Display array elements using loop
+    let display = "Array Elements:\n";
+    for (let num of numbers) {
+        display += num + " ";
+    }
+
+    // 4) Add new numbers using Spread operator
+    numbers = [...numbers, 50, 60];
+
+    // 3) Arrow function to find sum
+    const findSum = (arr) => {
+        let sum = 0;
+        for (let n of arr) {
+            sum += n;
+        }
+        return sum;
+    };
+
+    let total = findSum(numbers);
+
+    // 5) Display result using alert
+    alert(
+        display +
+        "\n\nAfter adding new elements:\n" +
+        numbers.join(" ") +
+        "\n\nSum of all numbers: " + total
+    );
+</script>
+
+</body>
+</html>

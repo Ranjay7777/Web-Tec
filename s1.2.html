@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Examination Registration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f3;
+        }
+        form {
+            width: 500px;
+            margin: 30px auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 6px;
+        }
+        h2 {
+            text-align: center;
+        }
+        fieldset {
+            border: 2px solid #333;
+            margin-bottom: 15px;
+            padding: 15px;
+        }
+        legend {
+            font-weight: bold;
+        }
+        label {
+            display: block;
+            margin-top: 8px;
+        }
+        input, select {
+            width: 100%;
+            padding: 6px;
+            margin-top: 4px;
+        }
+        .radio-group input {
+            width: auto;
+        }
+        input[type="submit"] {
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            width: 100%;
+        }
+        input[type="submit"]:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<form action="#" method="post">
+    <h2>Online Examination Registration</h2>
+
+    <!-- SECTION 1: Candidate Information -->
+    <fieldset>
+        <legend>Candidate Information</legend>
+
+        <label>Full Name:</label>
+        <input type="text" name="fullname" required>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="phone" 
+               pattern="[0-9]{10}" 
+               title="Enter exactly 10 digits" 
+               required>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" 
+               min="1900-01-01" 
+               max="2008-12-31" 
+               required>
+
+        <label>Aadhar Number:</label>
+        <input type="text" name="aadhar" 
+               pattern="[0-9]{12}" 
+               title="Enter 12-digit Aadhar number" 
+               required>
+
+        <label>Exam Shift:</label>
+        <div class="radio-group">
+            <input type="radio" name="shift" value="Morning" required> Morning
+            <input type="radio" name="shift" value="Evening"> Evening
+        </div>
+
+        <label>Exam Difficulty Preference (1–10):</label>
+        <input type="range" name="difficulty" min="1" max="10" required>
+    </fieldset>
+
+    <input type="submit" value="Submit Registration">
+</form>
+
+</body>
+</html>

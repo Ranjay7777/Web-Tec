@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Object Creation</title>
+</head>
+<body>
+
+    <h1>JavaScript Object Creation</h1>
+
+    <h2>Object Literal:</h2>
+
+    <script>
+        // Using Object Literal
+        var personLiteral = {
+            firstName: "Archit",
+            lastName: "Goel",
+            age: 30
+        };
+
+        document.write("Name: " + personLiteral.firstName + " " + personLiteral.lastName + "<br>");
+        document.write("Age: " + personLiteral.age + "<br>");
+    </script>
+     
+    <h2>Object Instance:</h2>
+    <script>
+        // Using Object INstantation
+        var personInstance = new Object();
+        personInstance.firstName = "Akshay";
+        personInstance.lastName = "jain";
+        personInstance.age = 25;
+
+        document.write("Name: " + personInstance.firstName + " " + personInstance.lastName + "<br>");
+        document.write("Age: " + personInstance.age + "<br>");
+    </script>
+
+    <h2>Object Constructor:</h2>
+    <script>
+        // Using Object Constructor
+        function Person(firstName, lastName, age) {
+            this.firstName = firstName;
+            this.lastName = lastName;
+            this.age = age;
+        }
+
+        var personConstructor = new Person("neeraj", "mittal", 35);
+        var personConstructor1 = new Person("Archit", "goel", 34);
+
+        document.write("Name: " + personConstructor.firstName + " " + personConstructor.lastName + "<br>");
+        document.write("Age: " + personConstructor.age + "<br>");
+
+        document.write("Name: " + personConstructor1.firstName + " " + personConstructor1.lastName + "<br>");
+        document.write("Age: " + personConstructor1.age + "<br>");
+    </script>
+</body>
+</html>

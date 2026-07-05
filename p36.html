@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS table :styling even and odd cells</title>
+    <style>
+        tr:nth-child(odd){
+            background-color:white;
+        }
+        tr:nth-child(even){
+            background-color:red;
+        }
+        tr:nth-child(odd) td:nth-child(odd){
+            color: green;
+            font-size: italic;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+
+        </tr>
+            <td>Row 1, Cell 1</td>
+            <td>Row 1, Cell 2</td>
+        </tr>
+        <tr>
+            <td>Row 2, Cell 1</td>
+            <td>Row 2, Cell 2</td>
+        </tr>
+        <tr>
+            <td>Row 3, Cell 1</td>
+            <td>Row 3, Cell 2</td>
+        </tr>
+    </table>
+</body>
+</html>

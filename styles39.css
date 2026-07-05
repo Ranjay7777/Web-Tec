@@ -1,0 +1,9 @@
+/* Apply styles to the box */
+.box {
+    width: 600px;
+    height: 200px;
+    background-color: yellow;
+    border: 10px solid red;
+    padding: 200px;
+    margin: 80px;
+}

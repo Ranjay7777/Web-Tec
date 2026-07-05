@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Callback Functions in ES6</title>
+</head>
+
+<body>
+    <h1>Callback Functions Example</h1>
+
+    <div>
+        <label for="num1">Number 1:</label>
+        <input type="number" id="num1">
+    </div>
+
+    <div>
+        <label for="num2">Number 2:</label>
+        <input type="number" id="num2">
+    </div>
+
+    <div>
+        <button id="add">Add</button>
+        <button id="subtract">Subtract</button>
+        <button id="multiply">Multiply</button>
+        <button id="divide">Divide</button>
+    </div>
+
+    <div>
+        <p>Result: <span id="result"></span></p>
+    </div>
+
+    <script>
+        // Callback function
+        function calculate(a, b, operation) {
+            return operation(a, b);
+        }
+
+        // ES6 Arrow Functions
+        const add = (a, b) => a + b;
+        const subtract = (a, b) => a - b;
+        const multiply = (a, b) => a * b;
+        const divide = (a, b) => {
+            if (b === 0) {
+                return "Cannot divide by zero";
+            }
+            return a / b;
+        };
+
+        document.getElementById("add").onclick = function () {
+            let n1 = Number(document.getElementById("num1").value);
+            let n2 = Number(document.getElementById("num2").value);
+            document.getElementById("result").innerHTML = calculate(n1, n2, add);
+        };
+
+        document.getElementById("subtract").onclick = function () {
+            let n1 = Number(document.getElementById("num1").value);
+            let n2 = Number(document.getElementById("num2").value);
+            document.getElementById("result").innerHTML = calculate(n1, n2, subtract);
+        };
+
+        document.getElementById("multiply").onclick = function () {
+            let n1 = Number(document.getElementById("num1").value);
+            let n2 = Number(document.getElementById("num2").value);
+            document.getElementById("result").innerHTML = calculate(n1, n2, multiply);
+        };
+
+        document.getElementById("divide").onclick = function () {
+            let n1 = Number(document.getElementById("num1").value);
+            let n2 = Number(document.getElementById("num2").value);
+            document.getElementById("result").innerHTML = calculate(n1, n2, divide);
+        };
+    </script>
+
+</body>
+</html>

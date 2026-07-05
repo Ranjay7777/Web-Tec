@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cricket Match Scorecard</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f7;
+        }
+
+        table {
+            width: 95%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background-color: #ffffff;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: center;
+        }
+
+        .team {
+            background-color: #0f9d8a;
+            color: white;
+            font-size: 18px;
+            text-align: left;
+        }
+
+        .header {
+            background-color: #e6e6e6;
+            font-weight: bold;
+        }
+
+        .highlight {
+            background-color: #e8f4ff;
+            font-weight: bold;
+        }
+
+        .left {
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+<table>
+
+    <!-- TEAM SCORE -->
+    <tr>
+        <th colspan="8" class="team">India — 284/7 (50 Overs)</th>
+    </tr>
+
+    <!-- BATTING HEADERS -->
+    <tr class="header">
+        <th rowspan="2">Batter</th>
+        <th rowspan="2">Dismissal</th>
+        <th colspan="6">Batting Statistics</th>
+    </tr>
+    <tr class="header">
+        <th>R</th>
+        <th>B</th>
+        <th>4s</th>
+        <th>6s</th>
+        <th>SR %</th>
+        <th>Contribution %</th>
+    </tr>
+
+    <!-- BATTING DATA -->
+    <tr>
+        <td class="left">Rohit Sharma</td>
+        <td class="left">c Will Young b Kristian Clarke</td>
+        <td>24</td><td>38</td><td>4</td><td>0</td><td>63.16</td><td>8.45%</td>
+    </tr>
+
+    <tr class="highlight">
+        <td class="left">Shubman Gill (c)</td>
+        <td class="left">c Daryl Mitchell b Jamieson</td>
+        <td>56</td><td>53</td><td>9</td><td>1</td><td>105.66</td><td>19.72%</td>
+    </tr>
+
+    <tr>
+        <td class="left">Virat Kohli</td>
+        <td class="left">b Kristian Clarke</td>
+        <td>23</td><td>29</td><td>2</td><td>0</td><td>79.31</td><td>8.10%</td>
+    </tr>
+
+    <tr>
+        <td class="left">Shreyas Iyer</td>
+        <td class="left">c Bracewell b Clarke</td>
+        <td>8</td><td>17</td><td>0</td><td>0</td><td>47.06</td><td>2.82%</td>
+    </tr>
+
+    <tr class="highlight">
+        <td class="left">KL Rahul (wk)</td>
+        <td class="left">not out</td>
+        <td>112</td><td>92</td><td>11</td><td>1</td><td>121.74</td><td>39.43%</td>
+    </tr>
+
+    <tr>
+        <td class="left">Ravindra Jadeja</td>
+        <td class="left">c & b Bracewell</td>
+        <td>27</td><td>44</td><td>1</td><td>0</td><td>61.36</td><td>9.50%</td>
+    </tr>
+
+    <tr>
+        <td class="left">Nitish Kumar Reddy</td>
+        <td class="left">c Phillips b Foulkes</td>
+        <td>20</td><td>21</td><td>0</td><td>1</td><td>95.24</td><td>7.04%</td>
+    </tr>
+
+    <tr>
+        <td class="left">Harshit Rana</td>
+        <td class="left">c Bracewell b Lennox</td>
+        <td>2</td><td>4</td><td>0</td><td>0</td><td>50.00</td><td>0.70%</td>
+    </tr>
+
+    <tr>
+        <td class="left">Mohammed Siraj</td>
+        <td class="left">not out</td>
+        <td>2</td><td>3</td><td>0</td><td>0</td><td>66.67</td><td>0.70%</td>
+    </tr>
+
+    <!-- EXTRAS & TOTAL -->
+    <tr class="header">
+        <td colspan="2" class="left">Extras</td>
+        <td colspan="6">10 (b 0, lb 2, w 7, nb 1)</td>
+    </tr>
+
+    <tr class="header">
+        <td colspan="2" class="left">Total</td>
+        <td colspan="6">284/7 (50 Overs, RR: 5.68)</td>
+    </tr>
+
+    <!-- DID NOT BAT -->
+    <tr class="header">
+        <td colspan="8" class="left">Did Not Bat: Kuldeep Yadav, Prasidh Krishna</td>
+    </tr>
+
+    <!-- BOWLING HEADERS -->
+    <tr class="header">
+        <th rowspan="2">Bowler</th>
+        <th colspan="7">Bowling Statistics</th>
+    </tr>
+    <tr class="header">
+        <th>O</th>
+        <th>M</th>
+        <th>R</th>
+        <th>W</th>
+        <th>NB</th>
+        <th>WD</th>
+        <th>ECO</th>
+    </tr>
+
+    <!-- BOWLING DATA -->
+    <tr>
+        <td class="left">Kyle Jamieson</td>
+        <td>10</td><td>2</td><td>70</td><td>1</td><td>0</td><td>1</td><td>7.00</td>
+    </tr>
+
+    <tr>
+        <td class="left">Zakary Foulkes</td>
+        <td>9</td><td>0</td><td>67</td><td>1</td><td>0</td><td>2</td><td>7.40</td>
+    </tr>
+
+    <tr class="highlight">
+        <td class="left">Kristian Clarke</td>
+        <td>8</td><td>0</td><td>56</td><td>3</td><td>1</td><td>2</td><td>7.00</td>
+    </tr>
+
+    <tr>
+        <td class="left">Jayden Lennox</td>
+        <td>10</td><td>0</td><td>42</td><td>1</td><td>0</td><td>2</td><td>4.20</td>
+    </tr>
+
+    <tr class="highlight">
+        <td class="left">Michael Bracewell (c)</td>
+        <td>10</td><td>1</td><td>34</td><td>1</td><td>0</td><td>0</td><td>3.40</td>
+    </tr>
+
+    <tr>
+        <td class="left">Glenn Phillips</td>
+        <td>3</td><td>0</td><td>13</td><td>0</td><td>0</td><td>0</td><td>4.30</td>
+    </tr>
+
+</table>
+
+</body>
+</html>

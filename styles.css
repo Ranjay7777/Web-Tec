@@ -1,0 +1,34 @@
+/* Styles for text elements */
+.title {
+    font-family: Arial, sans-serif;
+    font-size: 140px;
+    color: rgb(10, 10, 10);
+}
+
+.paragraph {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    color: rgb(255, 0, 187);
+}
+
+.box {
+    width: 200px;
+    height: 250px;
+    background-color: #f0f0f0;
+    border: 2px solid #333;
+    padding: 600px;
+    margin: 100px;
+}
+.navbar li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+/* Hover effect */
+.navbar li a:hover {
+    background-color: #d900c0;
+}

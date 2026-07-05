@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Augmented Function Example</title>
+</head>
+<body>
+
+<h1>Augmented Function Example</h1>
+
+<p>Original Function:</p>
+<pre id="originalFunctionOutput"></pre>
+
+<p>Augmented Function:</p>
+<pre id="augmentedFunctionOutput"></pre>
+
+<script>
+    // Original functiong
+    function originalFunction(a, b) {
+        return a + b;
+    }
+
+    // Augmented function
+    function augmentedFunction(a, b) {
+        var result = originalFunction(a, b);
+        return result;   // extra behaviour added
+    }
+
+    // Display results
+    var originalResult = originalFunction(5, 3);
+    var augmentedResult = augmentedFunction(5, 3);
+
+    document.getElementById("originalFunctionOutput").innerText =
+        "originalFunction(5, 3) = " + originalResult;
+
+    document.getElementById("augmentedFunctionOutput").innerText =
+        "augmentedFunction(5, 3) = " + augmentedResult;
+</script>
+
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Position Properties</title>
+
+    <style>
+        body {
+            height: 1500px; /* to show fixed position effect */
+        }
+
+        .box {
+            width: 200px;
+            height: 100px;
+            border: 2px solid black;
+            padding: 10px;
+            margin: 20px;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* Static Position */
+        .static {
+            position: static;
+            background-color: steelblue;
+        }
+
+        /* Relative Position */
+        .relative {
+            position: relative;
+            top: 20px;
+            left: 30px;
+            background-color: green;
+        }
+
+        /* Absolute Position */
+        .absolute {
+            position: absolute;
+            top: 200px;
+            right: 50px;
+            background-color: orange;   
+        }
+
+        /* Fixed Position */
+        .fixed {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box static">Position: Static</div>
+
+    <div class="box relative">Position: Relative</div>
+
+    <div class="box absolute">Position: Absolute</div>
+
+    <div class="box fixed">Position: Fixed</div>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+/* Reset some default styles for the body */
+body {
+    margin: 50px;
+    padding: 300px;
+}
+
+/* Style the header */
+header {
+    background-color: rgb(135, 250, 162); /* blue */
+    color: rgb(143, 86, 196);
+    text-align: left;
+    padding: 10px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+/* Style the sidebar */
+.sidebar {
+    background-color: #f8faf9;   /* light grey */
+    height: 100%;
+    width: 100px;
+    position: fixed;
+    top: 100px;                  /* height of header */
+    left: 0;
+    overflow-x: hidden;
+    padding-top: 50px;
+}
+
+/* Style the sidebar links */
+.sidebar nav ul {
+    list-style-type: none;
+    padding: 20px;
+}
+
+.sidebar nav ul li {
+    margin-bottom: 50px;
+}
+
+/* Style the main content */
+main {
+    margin-left: 100px;          /* width of sidebar */
+    padding: 40px;
+    margin-top: 0px;
+}
+
+/* Hover effect (FIXED) */
+.sidebar nav ul li a:hover {
+    color: rgb(218, 90, 16);
+}
